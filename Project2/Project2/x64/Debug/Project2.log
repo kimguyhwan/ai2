@@ -1,0 +1,10 @@
+﻿  main.c
+C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\Project2\main.c(34,13): warning C4244: '=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\Project2\main.c(35,13): warning C4244: '=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\Project2\main.c(49,13): warning C4244: '=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\Project2\main.c(50,13): warning C4244: '=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\Project2\main.c(79,13): warning C4244: '=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\Project2\main.c(80,13): warning C4244: '=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\Project2\main.c(97,13): warning C4244: '=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\Project2\main.c(98,13): warning C4244: '=': 'double'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  Project2.vcxproj -> C:\Users\user\OneDrive\바탕 화면\ㅅㅂ\Project2\x64\Debug\Project2.exe
